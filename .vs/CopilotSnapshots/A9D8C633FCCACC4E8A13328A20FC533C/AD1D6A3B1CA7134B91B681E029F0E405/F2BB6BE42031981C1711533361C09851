@@ -1,0 +1,71 @@
+﻿using System;
+using System.Collections.Generic;
+
+List<string> tasks = []; // Collection expression
+
+while (true)
+{
+    // Raw string literal for cleaner multi-line string output
+    Console.WriteLine("""
+    1. View Tasks
+    2. Add Task
+    3. Mark Task Complete
+    4. Exit
+    """);
+    Console.Write("Enter your choice: ");
+
+    // Inline variable declaration for 'out' parameter
+    if (int.TryParse(Console.ReadLine(), out int choice))
+    {
+        switch (choice)
+        {
+            case 1:
+                if (tasks.Count == 0)
+                {
+                    Console.WriteLine("No tasks available.");
+                }
+                else
+                {
+                    for (int i = 0; i < tasks.Count; i++)
+                    {
+                        Console.WriteLine($"{i + 1}. {tasks[i]}");
+                    }
+                }
+                break;
+
+            case 2:
+                Console.Write("Enter the task: ");
+                string? task = Console.ReadLine();
+                if (!string.IsNullOrWhiteSpace(task))
+                {
+                    tasks.Add(task);
+                    Console.WriteLine("Task added.");
+                }
+                break;
+
+            case 3:
+                Console.Write("Enter the task number to mark complete: ");
+                if (int.TryParse(Console.ReadLine(), out int taskNumber) && taskNumber > 0 && taskNumber <= tasks.Count)
+                {
+                    tasks[taskNumber - 1] += " [Complete]";
+                    Console.WriteLine("Task marked as complete.");
+                }
+                else
+                {
+                    Console.WriteLine("Invalid task number.");
+                }
+                break;
+
+            case 4:
+                return; // Replaces the 'exit = true' for immediate termination
+
+            default:
+                Console.WriteLine("Invalid option, please try again.");
+                break;
+        }
+    }
+    else
+    {
+        Console.WriteLine("Please enter a valid number.");
+    }
+}

@@ -1,0 +1,14 @@
+D:\coursera\practiceCode\practiceCode\bin\Debug\net10.0\practiceCode.exe
+D:\coursera\practiceCode\practiceCode\bin\Debug\net10.0\practiceCode.deps.json
+D:\coursera\practiceCode\practiceCode\bin\Debug\net10.0\practiceCode.runtimeconfig.json
+D:\coursera\practiceCode\practiceCode\bin\Debug\net10.0\practiceCode.dll
+D:\coursera\practiceCode\practiceCode\bin\Debug\net10.0\practiceCode.pdb
+D:\coursera\practiceCode\practiceCode\obj\Debug\net10.0\practiceCode.GeneratedMSBuildEditorConfig.editorconfig
+D:\coursera\practiceCode\practiceCode\obj\Debug\net10.0\practiceCode.AssemblyInfoInputs.cache
+D:\coursera\practiceCode\practiceCode\obj\Debug\net10.0\practiceCode.AssemblyInfo.cs
+D:\coursera\practiceCode\practiceCode\obj\Debug\net10.0\practiceCode.csproj.CoreCompileInputs.cache
+D:\coursera\practiceCode\practiceCode\obj\Debug\net10.0\practiceCode.dll
+D:\coursera\practiceCode\practiceCode\obj\Debug\net10.0\refint\practiceCode.dll
+D:\coursera\practiceCode\practiceCode\obj\Debug\net10.0\practiceCode.pdb
+D:\coursera\practiceCode\practiceCode\obj\Debug\net10.0\practiceCode.genruntimeconfig.cache
+D:\coursera\practiceCode\practiceCode\obj\Debug\net10.0\ref\practiceCode.dll

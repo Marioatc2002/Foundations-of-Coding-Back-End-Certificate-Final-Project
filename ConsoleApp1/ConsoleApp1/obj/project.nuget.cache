@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "5y4jOvy7KZM=",
+  "success": true,
+  "projectFilePath": "D:\\coursera\\practiceCode\\ConsoleApp1\\ConsoleApp1\\ConsoleApp1.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Marbr\\.nuget\\packages\\pastel\\7.0.1\\pastel.7.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}
