@@ -29,7 +29,7 @@ Follow these steps to run a local instance
 ### Installation
 
 1. Clone the repository:
-   ```bash
+   ```
    git clone https://github.com/Marioatc2002/Foundations-of-Coding-Back-End-Certificate-Final-Project.git
    ```
 2. On your terminal navigate into the directory
@@ -40,8 +40,8 @@ Follow these steps to run a local instance
 
 3. Execute the following command:
 
-   ```dotnet run
-
+   ```
+   dotnet run
    ```
 
 4. Follow the intructions in the program
